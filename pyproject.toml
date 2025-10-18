@@ -1,0 +1,8 @@
+[project]
+name = "lyrics-blanker"
+version = "0.1.0"
+description = "Blank random words in lyrics to create cloze worksheets."
+authors = [ { name = "Generated" } ]
+
+[tool.pytest.ini_options]
+minversion = "6.0"
